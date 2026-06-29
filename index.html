@@ -1,0 +1,1481 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="h-full scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الامتحان التدريبي الشامل للتربية الإسلامية | الصف الثاني عشر</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cairo & Amiri -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Theme Configuration with Tailwind -->
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                        amiri: ['Amiri', 'serif'],
+                    },
+                    colors: {
+                        emerald: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            200: '#bbf7d0',
+                            500: '#10b981',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            800: '#166534',
+                            900: '#14532d',
+                        },
+                        gold: {
+                            50: '#fdfbeb',
+                            100: '#fcf6cd',
+                            500: '#d97706',
+                            600: '#b45309',
+                            700: '#78350f',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            font-size: var(--app-font-size, 16px);
+            transition: font-size 0.2s ease, background-color 0.3s ease, color 0.3s ease;
+        }
+        .q-verse {
+            font-family: 'Amiri', serif;
+            font-size: 1.35em;
+            line-height: 2.2;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: rgba(0, 0, 0, 0.05);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(22, 163, 74, 0.3);
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(22, 163, 74, 0.5);
+        }
+        @media print {
+            header, aside, .no-print {
+                display: none !important;
+            }
+            main {
+                max-width: 100% !important;
+                width: 100% !important;
+                padding: 0 !important;
+            }
+            .print-full-width {
+                width: 100% !important;
+                box-shadow: none !important;
+                border: none !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-900 dark:text-slate-100 min-h-full flex flex-col transition-colors duration-300">
+
+    <!-- Top Navigation Header -->
+    <header class="sticky top-0 z-40 bg-white/90 dark:bg-slate-950/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 shadow-sm transition-colors duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-4 space-x-reverse">
+                <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-emerald-600 to-teal-500 flex items-center justify-center text-white shadow-md shadow-emerald-500/20">
+                    <i class="fa-solid fa-mosque text-xl"></i>
+                </div>
+                <div>
+                    <h1 class="text-lg font-bold text-slate-900 dark:text-white leading-tight">الامتحان التدريبي الشامل</h1>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">مادة التربية الإسلامية | الصف الثاني عشر (2025 - 2026 م)</p>
+                    <p class="text-xs text-emerald-600 dark:text-emerald-400 font-bold mt-1"><i class="fa-solid fa-chalkboard-user ml-1"></i> عمل الأستاذ : أُبي كاش</p>
+                </div>
+            </div>
+
+            <!-- Utility Controls (Dark Mode Toggle) -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <!-- Theme Toggle Button -->
+                <button id="themeToggle" onclick="toggleTheme()" class="w-10 h-10 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 flex items-center justify-center text-slate-600 dark:text-slate-300 transition" title="تبديل المظهر">
+                    <i class="fa-solid fa-moon dark:hidden"></i>
+                    <i class="fa-solid fa-sun hidden dark:block text-amber-400"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Body -->
+    <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col lg:flex-row gap-6">
+        
+        <!-- Welcome / Landing Screen (Shown before exam starts) -->
+        <div id="welcomeScreen" class="w-full max-w-3xl mx-auto my-auto text-center bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 sm:p-10 shadow-xl transition-all">
+            <span class="inline-flex items-center justify-center w-20 h-20 rounded-full bg-emerald-100 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 mb-6 shadow-inner animate-pulse">
+                <i class="fa-solid fa-graduation-cap text-4xl"></i>
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mb-3">جاهز لبدء الامتحان التدريبي الشامل؟</h2>
+            <p class="text-slate-600 dark:text-slate-400 max-w-xl mx-auto mb-2 leading-relaxed text-sm sm:text-base">
+                تمت صياغة أسئلة هذا الامتحان لمحاكاة معايير ونواتج التعلم الواردة في ملف الهيكل الرسمي المعتمد للفصل الدراسي الثالث بوزارة التربية والتعليم بدولة الإمارات العربية المتحدة.
+            </p>
+            <p class="text-sm text-emerald-600 dark:text-emerald-400 font-bold mb-8"><i class="fa-solid fa-pen-nib ml-1"></i> عمل الأستاذ : أُبي كاش</p>
+
+            <!-- Mode Selection Cards -->
+            <div class="grid md:grid-cols-2 gap-4 max-w-2xl mx-auto mb-8">
+                <!-- Real Exam Mode Option -->
+                <label class="relative flex flex-col p-5 bg-slate-50 dark:bg-slate-900 border-2 border-slate-200 dark:border-slate-800 rounded-xl cursor-pointer hover:border-emerald-500 transition group text-right">
+                    <input type="radio" name="examModeSel" value="exam" checked class="absolute top-4 left-4 h-5 w-5 text-emerald-600 focus:ring-emerald-500 border-slate-300">
+                    <div class="pl-6">
+                        <span class="block font-bold text-slate-900 dark:text-white group-hover:text-emerald-600 transition text-lg mb-1">
+                            <i class="fa-solid fa-stopwatch ml-2 text-emerald-500"></i> وضع الاختبار الواقعي
+                        </span>
+                        <span class="block text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+                            عدّاد تنازلي مستمر (120 دقيقة)، وتُعرض النتيجة المفصلة مع الشروحات الإيضاحية بعد تسليم كامل أوراق الامتحان فقط.
+                        </span>
+                    </div>
+                </label>
+
+                <!-- Training Mode Option -->
+                <label class="relative flex flex-col p-5 bg-slate-50 dark:bg-slate-900 border-2 border-slate-200 dark:border-slate-800 rounded-xl cursor-pointer hover:border-emerald-500 transition group text-right">
+                    <input type="radio" name="examModeSel" value="practice" class="absolute top-4 left-4 h-5 w-5 text-emerald-600 focus:ring-emerald-500 border-slate-300">
+                    <div class="pl-6">
+                        <span class="block font-bold text-slate-900 dark:text-white group-hover:text-emerald-600 transition text-lg mb-1">
+                            <i class="fa-solid fa-chalkboard-user ml-2 text-emerald-500"></i> وضع التدريب الذاتي
+                        </span>
+                        <span class="block text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+                            مراجعة غير مؤقتة، يتم تزويدك بتصحيح فوري لكل سؤال بمجرد اختياره لمساعدتك على فهم الدرس وترسيخ المعلومة.
+                        </span>
+                    </div>
+                </label>
+            </div>
+
+            <!-- Start Button -->
+            <button onclick="startExam()" class="inline-flex items-center justify-center px-8 py-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-lg rounded-xl shadow-lg shadow-emerald-600/30 hover:shadow-emerald-700/40 transform hover:-translate-y-0.5 active:translate-y-0 transition w-full sm:w-auto">
+                ابدأ رحلة الامتحان الآن
+                <i class="fa-solid fa-arrow-left mr-3"></i>
+            </button>
+        </div>
+
+        <!-- Quiz Main Interface Wrapper (Hidden by default, displayed on start) -->
+        <div id="quizInterface" class="hidden w-full flex flex-col lg:flex-row gap-6">
+            
+            <!-- Left Panel: Sidebar containing Progress, Grid Navigation & Actions -->
+            <aside class="w-full lg:w-80 shrink-0 flex flex-col gap-6 order-2 lg:order-1 no-print">
+                <!-- Timer and Status Card -->
+                <div class="bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-md">
+                    <!-- Mode Indicator Tag -->
+                    <div class="flex items-center justify-between mb-4 pb-4 border-b border-slate-100 dark:border-slate-900">
+                        <span class="text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider">وضع التشغيل</span>
+                        <span id="activeModeBadge" class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">
+                            جاري التحميل...
+                        </span>
+                    </div>
+
+                    <!-- Countdown Timer -->
+                    <div id="timerContainer" class="flex items-center justify-between p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200/50 dark:border-slate-800/50 mb-4">
+                        <div class="flex items-center space-x-3 space-x-reverse">
+                            <span class="text-rose-500 animate-pulse text-lg" id="timerIcon"><i class="fa-regular fa-clock"></i></span>
+                            <span class="text-sm font-semibold text-slate-500 dark:text-slate-400">الوقت المتبقي:</span>
+                        </div>
+                        <span id="countdownTimer" class="font-mono text-xl font-bold text-slate-800 dark:text-white">120:00</span>
+                    </div>
+
+                    <!-- Progression Status Info -->
+                    <div class="space-y-3">
+                        <div class="flex justify-between text-xs font-bold text-slate-500 dark:text-slate-400">
+                            <span>مدى التقدم في الإجابات:</span>
+                            <span id="progressPercent">0%</span>
+                        </div>
+                        <!-- Micro Progress Bar -->
+                        <div class="w-full bg-slate-100 dark:bg-slate-800 h-2 rounded-full overflow-hidden">
+                            <div id="progressBarFill" class="bg-gradient-to-r from-emerald-500 to-teal-500 h-full w-0 transition-all duration-300"></div>
+                        </div>
+                        <!-- Counters -->
+                        <div class="grid grid-cols-2 gap-2 text-center text-xs mt-2">
+                            <div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded-lg border border-slate-100 dark:border-slate-800">
+                                <span class="block font-bold text-slate-700 dark:text-slate-300 text-sm" id="answeredCounter">0 / 28</span>
+                                <span class="text-slate-400 dark:text-slate-500">تمت الإجابة</span>
+                            </div>
+                            <div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded-lg border border-slate-100 dark:border-slate-800">
+                                <span class="block font-bold text-amber-500 text-sm" id="flaggedCounter">0</span>
+                                <span class="text-slate-400 dark:text-slate-500">مُميز للمراجعة</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Questions Navigation Grid -->
+                <div class="bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-md flex-grow">
+                    <h3 class="text-sm font-bold text-slate-900 dark:text-white mb-3 flex items-center justify-between">
+                        <span>خريطة الأسئلة (28 سؤالاً)</span>
+                        <span class="text-xs text-slate-400 font-normal">اضغط للتنقل</span>
+                    </h3>
+                    
+                    <!-- Question Grid Buttons Wrapper -->
+                    <div id="questionsGrid" class="grid grid-cols-5 gap-2 mb-4">
+                        <!-- Filled dynamically by JavaScript -->
+                    </div>
+
+                    <!-- Legend -->
+                    <div class="border-t border-slate-100 dark:border-slate-800 pt-4 space-y-2">
+                        <div class="grid grid-cols-2 gap-2 text-[10px] text-slate-500 dark:text-slate-400 font-medium">
+                            <div class="flex items-center gap-1.5">
+                                <span class="w-3 h-3 rounded bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 inline-block"></span>
+                                <span>غير مُجاب</span>
+                            </div>
+                            <div class="flex items-center gap-1.5">
+                                <span class="w-3 h-3 rounded bg-emerald-600 inline-block"></span>
+                                <span>مُجاب عليه</span>
+                            </div>
+                            <div class="flex items-center gap-1.5">
+                                <span class="w-3 h-3 rounded bg-amber-500 inline-block"></span>
+                                <span>مُميز للمراجعة</span>
+                            </div>
+                            <div class="flex items-center gap-1.5">
+                                <span class="w-3 h-3 rounded border-2 border-emerald-500 bg-white dark:bg-slate-950 inline-block"></span>
+                                <span>السؤال الحالي</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Global Action Trigger -->
+                <button onclick="confirmSubmitExam()" class="w-full bg-rose-600 hover:bg-rose-700 dark:bg-rose-700 dark:hover:bg-rose-800 text-white font-bold py-3.5 px-4 rounded-xl shadow-md transition-all flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    إنهاء وتسليم الامتحان
+                </button>
+            </aside>
+
+            <!-- Right Panel: Active Question Area -->
+            <section class="flex-grow flex flex-col gap-6 order-1 lg:order-2">
+                
+                <!-- Question Details Card -->
+                <div class="bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 sm:p-8 shadow-md relative overflow-hidden transition-all duration-300">
+                    <!-- Top Ribbon Accent -->
+                    <div class="absolute top-0 right-0 left-0 h-1.5 bg-gradient-to-r from-emerald-600 to-teal-500"></div>
+
+                    <!-- Metadata Header -->
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-6 pb-4 border-b border-slate-100 dark:border-slate-900">
+                        <div class="flex items-center gap-2">
+                            <span id="questionCategory" class="inline-flex px-3 py-1 rounded-lg text-xs font-bold bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300">
+                                مهارة التفسير والفهم
+                            </span>
+                            <span id="questionTopic" class="text-xs font-semibold text-slate-400 dark:text-slate-500">
+                                الوحدة الخامسة / درس سورة النور
+                            </span>
+                        </div>
+                        
+                        <!-- Flag for review checkbox equivalent -->
+                        <button id="flagBtn" onclick="toggleFlagCurrentQuestion()" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-semibold border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-900 text-slate-500 dark:text-slate-400 transition">
+                            <i id="flagIcon" class="fa-regular fa-flag"></i>
+                            <span id="flagText">تمييز للمراجعة</span>
+                        </button>
+                    </div>
+
+                    <!-- Question Body text -->
+                    <div class="mb-8" id="questionTextContainer">
+                        <h3 class="text-xs font-bold text-emerald-600 dark:text-emerald-400 tracking-wider mb-2" id="questionNumberTitle">السؤال رقم 1</h3>
+                        <div id="activeQuestionText" class="text-lg font-bold text-slate-900 dark:text-white leading-relaxed">
+                            ما معنى اللفظ القرآني (يُزْجِي) في قوله تعالى: {أَلَمْ تَرَ أَنَّ اللَّهَ يُزْجِي سحاباً}؟
+                        </div>
+                    </div>
+
+                    <!-- Options list -->
+                    <div id="optionsContainer" class="space-y-3.5 mb-6">
+                        <!-- Filled dynamically by JavaScript -->
+                    </div>
+
+                    <!-- Feedback Container (Training Mode Only - Hidden in Exam Mode) -->
+                    <div id="trainingFeedback" class="hidden rounded-xl p-4 mb-4 transition-all duration-300">
+                        <div class="flex items-start gap-3">
+                            <span id="feedbackIcon" class="text-xl"></span>
+                            <div>
+                                <h4 id="feedbackTitle" class="font-bold text-sm">إجابة صحيحة</h4>
+                                <p id="feedbackText" class="text-xs mt-1 leading-relaxed text-slate-600 dark:text-slate-400"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pagination Buttons -->
+                <div class="flex items-center justify-between no-print">
+                    <button id="prevBtn" onclick="goToQuestion(-1)" class="inline-flex items-center justify-center px-5 py-3 rounded-xl border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 font-bold text-sm transition-all disabled:opacity-40 disabled:pointer-events-none gap-2">
+                        <i class="fa-solid fa-chevron-right"></i>
+                        السؤال السابق
+                    </button>
+
+                    <button id="nextBtn" onclick="goToQuestion(1)" class="inline-flex items-center justify-center px-5 py-3 rounded-xl bg-slate-900 text-white dark:bg-white dark:text-slate-900 hover:bg-slate-800 dark:hover:bg-slate-100 font-bold text-sm transition-all gap-2">
+                        السؤال التالي
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                </div>
+
+            </section>
+        </div>
+
+        <!-- Results Section Container (Hidden by default, displayed after submitting) -->
+        <div id="resultsScreen" class="hidden w-full max-w-5xl mx-auto flex flex-col gap-8 print-full-width">
+            
+            <!-- Overall Score & Visual Dial Summary Card -->
+            <div class="bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-3xl p-8 shadow-xl relative overflow-hidden">
+                <!-- Background decorative shapes -->
+                <div class="absolute -top-16 -right-16 w-32 h-32 bg-emerald-500/10 rounded-full blur-2xl"></div>
+                <div class="absolute -bottom-16 -left-16 w-32 h-32 bg-teal-500/10 rounded-full blur-2xl"></div>
+
+                <div class="grid md:grid-cols-12 gap-8 items-center">
+                    
+                    <!-- Circular Score Chart -->
+                    <div class="md:col-span-4 flex flex-col items-center justify-center text-center">
+                        <div class="relative w-44 h-44 flex items-center justify-center">
+                            <!-- SVG Progress Ring -->
+                            <svg class="w-full h-full transform -rotate-90">
+                                <circle cx="88" cy="88" r="76" class="stroke-slate-100 dark:stroke-slate-800" stroke-width="12" fill="transparent"/>
+                                <circle id="scoreRing" cx="88" cy="88" r="76" class="stroke-emerald-600 dark:stroke-emerald-500 transition-all duration-1000 ease-out" stroke-width="12" stroke-dasharray="477.5" stroke-dashoffset="477.5" stroke-linecap="round" fill="transparent"/>
+                            </svg>
+                            <div class="absolute flex flex-col items-center">
+                                <span id="resultsScoreNum" class="text-4xl font-extrabold text-slate-900 dark:text-white">0%</span>
+                                <span id="resultsGrade" class="text-xs font-bold text-emerald-600 dark:text-emerald-400 mt-1">ممتاز جـداً</span>
+                            </div>
+                        </div>
+                        <p class="text-sm font-bold text-slate-500 dark:text-slate-400 mt-4" id="resultsStatsSummary">تم حل 0 سؤال صحيح من أصل 28</p>
+                    </div>
+
+                    <!-- Performance Description & Actions -->
+                    <div class="md:col-span-8 flex flex-col justify-center text-right">
+                        <h2 class="text-2xl font-extrabold text-slate-900 dark:text-white mb-2" id="resultsTitle">مبارك!!</h2>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm md:text-base leading-relaxed mb-6" id="feedbackDescription">
+                            خذ لقطة شاشة و شاركني نتيجتك على تيلجرام <a href="https://t.me/OBAYKASH" target="_blank" class="text-emerald-600 dark:text-emerald-400 font-bold underline hover:opacity-80 transition">@OBAYKASH</a>
+                        </p>
+
+                        <!-- Actions bar -->
+                        <div class="flex flex-wrap gap-3 no-print">
+                            <button onclick="restartExam()" class="inline-flex items-center px-4 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-lg text-sm transition-all gap-2 shadow-lg shadow-emerald-600/20">
+                                <i class="fa-solid fa-rotate"></i>
+                                إعادة إجراء الامتحان من جديد
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Performance breakdowns by Categories -->
+            <div>
+                <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-4">تحليل الأداء حسب فئة الدروس</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4" id="categoryBreakdownContainer">
+                    <!-- Loaded dynamically via JavaScript -->
+                </div>
+            </div>
+
+            <!-- Complete Detailed Question-by-Question Review -->
+            <div>
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-4">
+                    <h3 class="text-lg font-bold text-slate-900 dark:text-white">مراجعة تفصيلية للأسئلة والإجابات</h3>
+                    <div class="flex bg-slate-100 dark:bg-slate-800 rounded-lg p-1 border border-slate-200 dark:border-slate-700 text-xs no-print">
+                        <button onclick="filterReview('all')" id="filter-all" class="px-3 py-1.5 font-bold rounded bg-white dark:bg-slate-700 shadow-sm transition">الكل</button>
+                        <button onclick="filterReview('correct')" id="filter-correct" class="px-3 py-1.5 font-bold rounded hover:bg-white dark:hover:bg-slate-700 transition">الصحيحة</button>
+                        <button onclick="filterReview('wrong')" id="filter-wrong" class="px-3 py-1.5 font-bold rounded hover:bg-white dark:hover:bg-slate-700 transition">الخاطئة</button>
+                    </div>
+                </div>
+                
+                <div class="space-y-3" id="detailedReviewContainer">
+                    <!-- Loaded dynamically via JavaScript -->
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer of Page -->
+    <footer class="bg-white dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 py-6 text-center text-xs text-slate-500 dark:text-slate-400 mt-10 no-print">
+        <p class="mb-2">امتحان تدريبي لمادة التربية الاسلامية | الصف الثاني عشر (2025 - 2026 م)</p>
+        <p class="text-sm font-bold text-emerald-600 dark:text-emerald-400"><i class="fa-solid fa-chalkboard-user ml-1"></i> عمل الأستاذ : أُبي كاش</p>
+    </footer>
+
+    <!-- MODALS SECTION -->
+    
+    <!-- Custom Message Modal (Replacing browser Alert and Confirm) -->
+    <div id="alertModal" class="fixed inset-0 z-50 overflow-y-auto hidden" role="dialog" aria-modal="true">
+        <div class="flex items-center justify-center min-h-screen px-4 pt-4 pb-20 text-center sm:block sm:p-0">
+            <div class="fixed inset-0 bg-slate-900/60 dark:bg-slate-950/80 transition-opacity backdrop-blur-sm"></div>
+            <span class="hidden sm:inline-block sm:align-middle sm:h-screen" aria-hidden="true">&#8203;</span>
+            <div class="inline-block align-bottom bg-white dark:bg-slate-900 rounded-2xl text-right overflow-hidden shadow-xl transform transition-all sm:my-8 sm:align-middle sm:max-w-md sm:w-full">
+                <div class="p-6">
+                    <div class="w-12 h-12 rounded-full bg-rose-100 dark:bg-rose-950/50 text-rose-600 dark:text-rose-400 flex items-center justify-center mb-4 text-2xl mx-auto">
+                        <i id="alertIcon" class="fa-solid fa-triangle-exclamation"></i>
+                    </div>
+                    <h3 id="alertTitle" class="text-lg font-bold text-center text-slate-900 dark:text-white mb-2">تنبيه هام</h3>
+                    <p id="alertMessage" class="text-sm text-slate-600 dark:text-slate-400 text-center leading-relaxed mb-6">هل أنت متأكد من تسليم الامتحان وإنهاء المحاولة؟</p>
+                    <div id="alertActionButtons" class="flex gap-3">
+                        <!-- Filled by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // QUESTION BANK: 28 Questions perfectly mapped to MoE Grade 12 Term 3 Blueprint
+        const questions = [
+            // 1. Surah An-Nur V5
+            {
+                id: 1,
+                category: "التفسير وعلوم القرآن",
+                topic: "سورة النور - دلالات وعظمة الله",
+                text: "ما معنى اللفظ القرآني (يُزْجِي) في قوله تعالى: <span class='q-verse'>{أَلَمْ تَرَ أَنَّ اللَّهَ يُزْجِي سَحَاباً}</span>؟",
+                options: [
+                    "يسوقه برفق ويدفعه لتأليفه",
+                    "يمزقه ويشتته في الآفاق",
+                    "ينزل منه المطر الشديد والبرد",
+                    "يجعله ثابتاً في موضع واحد"
+                ],
+                correct: 0,
+                explanation: "الزّجْيُ في اللغة هو السوق واليدفع اللطيف، وقوله تعالى {يُزْجِي سَحَاباً} أي يسوق السحاب بلطف وقدرة ليسير إلى حيث يشاء الله تعالى."
+            },
+            {
+                id: 2,
+                category: "التفسير وعلوم القرآن",
+                topic: "سورة النور - دلالات وعظمة الله",
+                text: "ما نوع المد الفرعي وحكمه في قوله تعالى: <span class='q-verse'>{وَيُنَزِّلُ مِنَ السَّمَاءِ}</span>؟",
+                options: [
+                    "مد منفصل - جائز",
+                    "مد متصل - واجب",
+                    "مد عارض للسكون - جائز",
+                    "مد بدل - جائز"
+                ],
+                correct: 1,
+                explanation: "كلمة (السَّمَاءِ) اجتمع فيها حرف المد مع الهمزة في كلمة واحدة، وهو تعريف المد المتصل، وحكمه الوجوب بمقدار 4 أو 5 حركات."
+            },
+            {
+                id: 3,
+                category: "التفسير وعلوم القرآن",
+                topic: "سورة النور - دلالات وعظمة الله",
+                text: "أي من الآيات التالية تدل على عظمة الله تعالى في خلق المخلوقات وتنوعها ومشيئته في حركتها؟",
+                options: [
+                    "قوله تعالى: {أَلَمْ تَرَ أَنَّ اللَّهَ يُزْجِي سَحَاباً ثُمَّ يُؤَلِّفُ بَيْنَهُ}",
+                    "قوله تعالى: {يُقَلِّبُ اللَّهُ اللَّيْلَ وَالنَّهَارَ إِنَّ فِي ذَلِكَ لَعِبْرَةً}",
+                    "قوله تعالى: {وَاللَّهُ خَلَقَ كُلَّ دَابَّةٍ مِّن مَّاءٍ فَمِنْهُم مَّن يَمْشِي عَلَى بَطْنِهِ}",
+                    "قوله تعالى: {وَعَدَ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَعَمِلُوا الصَّالِحَاتِ}"
+                ],
+                correct: 2,
+                explanation: "قوله تعالى {وَاللَّهُ خَلَقَ كُلَّ دَابَّةٍ مِّن مَّاءٍ...} تبين قدرة الله العظيمة في تنوع أشكال المخلوقات وطريقة حركتها فمنهم الزاحف والماشي على رجلين أو أربع."
+            },
+            // 2. Obedience & Compliance
+            {
+                id: 4,
+                category: "العقيدة والفكر الإسلامي",
+                topic: "درس الطاعة والامتثال",
+                text: "ما معنى قوله تعالى في ذم المنافقين: <span class='q-verse'>{وَإِن يَكُن لَّهُمُ الْحَقُّ يَأْتُوا إِلَيْهِ مُذْعِنِينَ}</span>؟",
+                options: [
+                    "منقادين خاضعين طمعاً في كسب مصالحهم",
+                    "مترددين وخائفين من الوقوع في عقاب الله",
+                    "معترضين ومستكبرين بغير وجه حق",
+                    "مدافعين عن حقوق المستضعفين"
+                ],
+                correct: 0,
+                explanation: "الإذعان هو الانقياد التام. والمنافقون إذا علموا أن الحكم الشرعي سيكون في صالحهم ومصلحتهم الخاصة، سارعوا بالحضور خاضعين مستسلمين لنيل غايتهم."
+            },
+            {
+                id: 5,
+                category: "العقيدة والفكر الإسلامي",
+                topic: "درس الطاعة والامتثال",
+                text: "كيف واجهت آيات سورة النور الأيمان الغليظة التي يقسمها المنافقون على الطاعة؟",
+                options: [
+                    "أمرت المؤمنين بقبول أيمانهم ظاهرياً",
+                    "بينت أن طاعتهم مكشوفة وزائفة والمطلوب طاعة حقيقية لا قَسَم كاذب",
+                    "فرضت عليهم كفارة يمين مشددة",
+                    "أعفتهم من التكاليف الشرعية تماماً"
+                ],
+                correct: 1,
+                explanation: "قال الله تعالى: {قُل لَّا تُقْسِمُوا ۖ طَاعَةٌ مَّعْرُوفَةٌ} أي لا داعي لأيمانكم الكاذبة، فالطاعة المطلوبة هي الطاعة الحقيقية المعروفة بالصدق لا بالأيمان والوعود الجوفاء."
+            },
+            {
+                id: 6,
+                category: "العقيدة والفكر الإسلامي",
+                topic: "درس الطاعة والامتثال",
+                text: "استنتج الفارق الرئيسي في ردة الفعل بين المؤمن والمنافق عند الدعوة لحكم الله ورسوله:",
+                options: [
+                    "المؤمن يقول سمعنا وأطعنا مستسلماً، بينما يعرض المنافق ويتولى إذا خالف الحكم هواه",
+                    "المنافق يبادر بالطاعة الفورية والمؤمن يطلب التأكد والتحقق من الحكم",
+                    "كلاهما يستجيب بالدرجة نفسها ولكن المنافق يؤخر الامتثال يوماً واحداً",
+                    "المؤمن يستفتي قلبه أولاً والمنافق يسلم بلا تفكير"
+                ],
+                correct: 0,
+                explanation: "المؤمنون الصادقون ديدنهم: {أَن يَقُولُوا سَمِعْنَا وَأَطَعْنَا} بينما المنافقون {إِذَا دُعُوا إِلَى اللَّهِ وَرَسُولِهِ لِيَحْكُمَ بَيْنَهُمْ إِذَا فَرِيقٌ مِّنْهُم مُّعْرِضُونَ}."
+            },
+            // 3. Tolerance with non-Muslims
+            {
+                id: 7,
+                category: "الهوية والبحوث الإسلامية",
+                topic: "التسامح مع المخالفين في العقيدة",
+                text: "وفقاً للمنهج الإسلامي، ما هو الأساس والمبرر العقدي والكوني لوجود الاختلاف في معتقدات البشر؟",
+                options: [
+                    "مشيئة الله تعالى في منح الإنسان حرية الاختيار والمسؤولية عن قراره",
+                    "قصور المجتمعات البشرية عن إدراك الحقائق المطلقة",
+                    "عدم وضوح الشرائع والرسالات السابقة للمستضعفين",
+                    "تنوع اللغات واللهجات بين الأمم قديماً"
+                ],
+                correct: 0,
+                explanation: "خلق الله الإنسان حراً ووهبه الإرادة، ومشيئة الله اقتضت ألا يجبر أحداً على الإيمان قسراً، قال تعالى: {وَلَوْ شَاءَ رَبُّكَ لَآمَنَ مَن فِي الْأَرْضِ كُلُّهُمْ جَمِيعًا}."
+            },
+            {
+                id: 8,
+                category: "الهوية والبحوث الإسلامية",
+                topic: "التسامح مع المخالفين في العقيدة",
+                text: "أي المظاهر التالية يمثل أسمى مراتب التسامح والتعايش التي أباحتها الشريعة الإسلامية مع أهل الكتاب؟",
+                options: [
+                    "السماح لهم بتبادل السلع فقط دون الحديث معهم",
+                    "حلّ طعامهم وتناول ذبائحهم ومصاهرتهم بالزواج من نسائهم العفيفات",
+                    "منعهم من ممارسة شعائرهم الدينية علناً في بلدانهم",
+                    "فرض العزلة التامة عليهم لحماية المجتمع المسلم"
+                ],
+                correct: 1,
+                explanation: "أباح الإسلام للمسلمين تناول طعام أهل الكتاب والزواج من نسائهم العفيفات، وهذا يقتضي المودة والألفة الأسرية والمشاركة الاجتماعية التامة."
+            },
+            // 4. Etiquette of Dreams & Visions
+            {
+                id: 9,
+                category: "الحديث الشريف والآداب",
+                topic: "آداب الإسلام في الرؤى والأحلام",
+                text: "قسمت التوجيهات النبوية ما يراه النائم إلى ثلاثة أقسام، ما هو القسم الذي يكون من الشيطان بهدف إحزان المؤمن؟",
+                options: [
+                    "الرؤيا الصالحة (البشرى)",
+                    "حديث النفس",
+                    "الحلم (التهويل والترويع)",
+                    "الرؤيا التنبؤية"
+                ],
+                correct: 2,
+                explanation: "الحلم يكون من الشيطان لترويع النائم وإدخال الغم عليه، ولذلك أمرنا النبي صلى الله عليه وسلم بالاستعاذة منه وإهماله."
+            },
+            {
+                id: 10,
+                category: "الحديث الشريف والآداب",
+                topic: "آداب الإسلام في الرؤى والأحلام",
+                text: "ما الأدب النبوي الصحيح الذي يسلكه المسلم إذا رأى في منامه رؤيا يكرهها ويخاف منها؟",
+                options: [
+                    "يكتبها في مذكراته وينشرها بين الناس لمعرفة آراء المعبرين",
+                    "ينفث عن يساره ثلاثاً، يستعيذ بالله من الشيطان، ويتحول عن جنبه الذي كان عليه، ولا يحدث بها أحداً",
+                    "يفسرها بأسوأ الاحتمالات حتى يتجنب حدوثها",
+                    "يبحث عن كفارة شرعية لإبطال الرؤيا الكريهة"
+                ],
+                correct: 1,
+                explanation: "أرشدنا الرسول صلى الله عليه وسلم عند رؤية ما نكره أن ننفث عن اليسار ثلاثاً ونستعيذ من الشيطان ونتحول عن الجنب ولا نخبر بها أحداً فإنها لا تضر."
+            },
+            // 5. Economic System in Islam
+            {
+                id: 11,
+                category: "الفقه الإسلامي ومعاملاته",
+                topic: "النظام الاقتصادي في الإسلام",
+                text: "يرتكز النظام الاقتصادي الإسلامي على أساس اعتقادي فريد يميزه عن النظم الوضعية، فما هو؟",
+                options: [
+                    "الملكية العامة المطلقة للدولة وإلغاء الملكية الفردية",
+                    "الملكية المزدوجة (الملكية الحقيقية لله، والإنسان مستخلف في التصرف بالمال وفق الضوابط الشرعية)",
+                    "إعطاء الحرية المطلقة للفرد في جمع المال بجميع الطرق دون قيود",
+                    "اعتبار الفقر قدراً حتمياً لا يجوز السعي لتغييره بالأسباب والتشريع"
+                ],
+                correct: 1,
+                explanation: "الملكية المزدوجة تعني أن المال هو مال الله حقيقةً، والإنسان هو مستخلف فيه لتنميته واستخدامه بطرق مشروعة مع كفالة الملكية الخاصة للأفراد والمنافع العامة للمجتمع."
+            },
+            // QUESTION 12 (حد الكفاية) REMOVED
+            // 6. Economic System (Part 2)
+            {
+                id: 12,
+                category: "الفقه الإسلامي ومعاملاته",
+                topic: "النظام الاقتصادي في الإسلام",
+                text: "تتجلى مرونة الأحكام التفصيلية والوسائل في النظام الاقتصادي الإسلامي من خلال:",
+                options: [
+                    "ثبات الأحكام الفقهية وتجميدها لعدم ملاءمة الواقع",
+                    "ثبات المقاصد والأسس الكلية، مع مرونة الفتاوى والوسائل والأساليب لتواكب التطورات الحديثة",
+                    "استعارة التشريعات الغربية بالكامل دون مراعاة للقيم الإسلامية",
+                    "إلغاء عقود التمويل والاكتفاء بالزكاة كأداة مالية وحيدة"
+                ],
+                correct: 1,
+                explanation: "يقوم الاقتصاد الإسلامي على ثبات المبادئ الكلية (مثل تحريم الربا والغش والأكل بالباطل) ومرونة الوسائل والأشكال التعاقدية كأدوات التمويل المعاصرة بما يتلاءم مع متطلبات العصر."
+            },
+            // 7. Surah An-Nur V6
+            {
+                id: 13,
+                category: "التفسير وعلوم القرآن",
+                topic: "سورة النور - الأحكام الشرعية للأكل والعلل",
+                text: "ما العلة الاجتماعية والجاهلية التي نزلت الآيات الكريمة لرفع الحرج وإبطالها في قوله تعالى: <span class='q-verse'>{لَّيْسَ عَلَى الْأَعْمَىٰ حَرَجٌ... وَلَا عَلَىٰ أَنفُسِكُمْ أَن تَأْكُلُوا مِن بُيُوتِكُمْ}</span>؟",
+                options: [
+                    "تحريم دخول بيوت الآخرين في النهار",
+                    "امتناع بعض العرب قديماً عن الأكل مع ذوي الأعذار (الأعمى والأعرج والمريض) تقذراً أو تحرجاً من مضايقتهم",
+                    "وجوب دفع ثمن الطعام للقرابة قبل أكله",
+                    "منع اجتماع العائلة الواحدة على مائدة واحدة"
+                ],
+                correct: 1,
+                explanation: "كان أهل الجاهلية وبعض المسلمين يتحرجون من الأكل مع الأعمى (لأنه لا يرى موضع الطعام الطيب) أو الأعرج (لأنه لا يتمكن من الجلوس جيداً) فنزل القرآن ليرفع الحرج ويؤكد على الألفة والرحمة."
+            },
+            {
+                id: 14,
+                category: "التفسير وعلوم القرآن",
+                topic: "سورة النور - الأحكام الشرعية للأكل والعلل",
+                text: "ما الأدب الشرعي المستفاد من قوله تعالى: <span class='q-verse'>{فَإِذَا دَخَلْتُم بُيُوتًا فَسَلِّمُوا عَلَىٰ أَنفُسِكُمْ تَحِيَّةً مِّنْ عِندِ اللَّهِ مُبَارَكَةً طَيِّبَةً}</span>؟",
+                options: [
+                    "وجوب السلام عند دخول البيوت حتى لو كانت خالية (بأن يسلم على نفسه وعلى من في البيت)",
+                    "أن السلام لا يشرع إلا للغرباء فقط",
+                    "ترك تحية أهل المنزل لعدم إزعاجهم",
+                    "البدء بالحديث قبل السلام والتحية"
+                ],
+                correct: 0,
+                explanation: "الأدب القرآني يوجب على المسلم عند دخول أي بيت، خاوياً كان أو مسكوناً، أن يلقي السلام، وإذا كان خالياً يسلم على نفسه بالصيغة الشرعية المباركة."
+            },
+            // 8. Etiquette with Messenger
+            {
+                id: 15,
+                category: "العقيدة والفكر الإسلامي",
+                topic: "الأدب مع الرسول صلى الله عليه وسلم",
+                text: "ما المعنى والنهي الوارد في قوله تعالى: <span class='q-verse'>{لَّا تَجْعَلُوا دُعَاءَ الرَّسُولِ بَيْنَكُمْ كَدُعَاءِ بَعْضِكُم بَعْضًا}</span>؟",
+                options: [
+                    "عدم دعوة النبي لتناول الطعام مع المؤمنين",
+                    "وجوب توقير النبي وأدب مناداته بأرقى الألقاب (يا رسول الله، يا نبي الله) بدلاً من ندائه باسمه مجرداً (يا محمد)",
+                    "تحريم الحديث مع النبي صلى الله عليه وسلم مطلقاً",
+                    "منع كتابة الرسائل للرسول"
+                ],
+                correct: 1,
+                explanation: "تنهى الآية الكريمة المؤمنين عن مناداة الرسول صلى الله عليه وسلم كما ينادي بعضهم بعضاً بالاسم المجرد، بل يجب تعظيمه وتوقيره بأبي هو وأمي والنداء بصفة الرسالة والنبورة."
+            },
+            {
+                id: 16,
+                category: "العقيدة والفكر الإسلامي",
+                topic: "الأدب مع الرسول صلى الله عليه وسلم",
+                text: "ما الحكم الشرعي والآداب المترتبة على الانصراف من المجلس العام الذي يجمع الإمام أو القيادة للتشاور في أمر جامع؟",
+                options: [
+                    "الانصراف فوراً دون إشعار أحد تجنباً للجدال",
+                    "وجوب الاستئذان من القائد أو الإمام قبل مغادرة المجلس العام احتراماً وتنظيماً لشأن الأمة",
+                    "كراهية حضور المجلس التشاوري من الأساس",
+                    "الاستئذان مستحب فقط وليس لازماً"
+                ],
+                correct: 1,
+                explanation: "امتدح الله في ختام سورة النور المؤمنين الصادقين الذين إذا كانوا مع الرسول صلى الله عليه وسلم على أمر جامع لم يذهبوا حتى يستأذنوه، لضمان تماسك ووحدة الصف."
+            },
+            {
+                id: 17,
+                category: "التفسير وعلوم القرآن",
+                topic: "الأدب مع الرسول صلى الله عليه وسلم",
+                text: "ما هي الدلالة العقدية والتحذير الإلهي الشديد الوارد في خاتمة سورة النور في قوله: <span class='q-verse'>{فَلْيَحْذَرِ الَّذِينَ يُخَالِفُونَ عَنْ أَمْرِهِ أَن تُصِيبَهُمْ فِتْنَةٌ}</span>؟",
+                options: [
+                    "مخالفة هدي وسنة النبي صلى الله عليه وسلم تؤدي للزيغ والضلال والعذاب في الدنيا والآخرة",
+                    "وجوب الهجرة الفورية من مكة المكرمة",
+                    "التحذير خاص بزمن الصحابة الكرام فقط ولا يشملنا",
+                    "الفتنة تعني زيادة الثروات والرخاء المادي"
+                ],
+                correct: 0,
+                explanation: "تحمل الآية تحذيراً شديداً لكل من يعرض عن أوامر الرسول صلى الله عليه وسلم وسنته أو يخالفها، بأن ذلك سبب للوقوع في فتن الشبهات والشهوات والضلال والهلاك."
+            },
+            // 9. Following & Imitation
+            {
+                id: 18,
+                category: "العقيدة والفكر الإسلامي",
+                topic: "درس الاتباع والتقليد",
+                text: "ما هو التعريف الدقيق للمقصود بـ (التقليد الجائز) في الشريعة الإسلامية؟",
+                options: [
+                    "اتباع أساليب الغرب في العادات التي تتعارض مع ثوابت الشريعة",
+                    "رجوع وتوقيف العامي غير القادر على الاجتهاد، أو المبتدئ، لفتوى عالم ثقة مجتهد في المسائل الفرعية",
+                    "تقليد الآباء والأجداد في المعتقدات القديمة والطقوس الخاطئة",
+                    "نسخ سلوكيات مشاهير الإعلام الاجتماعي دون تمييز"
+                ],
+                correct: 1,
+                explanation: "التقليد الجائز هو رجوع غير المختص بأدلة الفقه الفرعية إلى المجتهد المؤهل استناداً لقوله تعالى: {فَاسْأَلُوا أَهْلَ الذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ}."
+            },
+            {
+                id: 19,
+                category: "العقيدة والفكر الإسلامي",
+                topic: "درس الاتباع والتقليد",
+                text: "أي من الخيارات التالية يُعد خطراً حقيقياً وملموساً لـ (التقليد الأعمى) على شخصية الفرد والمجتمع؟",
+                options: [
+                    "تعطيل العقل البشري، وطمس الهوية الثقافية والدينية للمجتمع، وتكريس التبعية الثقافية",
+                    "تطوير الاختراعات العلمية المفيدة للمستقبل",
+                    "تنظيم القوانين الإدارية للمؤسسات التعليمية",
+                    "المحافظة على التراث الوطني الأصيل للشعوب"
+                ],
+                correct: 0,
+                explanation: "التقليد الأعمى يلغي دور العقل الذي كرم الله به الإنسان، ويؤدي إلى ذوبان الهوية الإسلامية وفقدان الاستقلال الفكري والحضاري."
+            },
+            // 10. Sheikh Zayed
+            {
+                id: 20,
+                category: "الهوية والبحوث الإسلامية",
+                topic: "الشيخ زايد بن سلطان رحمه الله",
+                text: "ما هي النظرة العميقة وقيمة (الاتحاد) في فكر ومنهج الوالد المؤسس الشيخ زايد بن سلطان آل نهيان رحمه الله؟",
+                options: [
+                    "رأى الاتحاد وسيلة لفرض الهيمنة الإقليمية فقط",
+                    "اعتقد أن الاتحاد هو صمام الأمان والسبيل الأوحد لتحقيق القوة والرخاء وصون هوية وتراث شعب الإمارات",
+                    "اعتبر الاتحاد تجربة سياسية مؤقتة تتغير بمرور السنين",
+                    "فضل التنمية المستقلة لكل إمارة على حدة دون دمج"
+                ],
+                correct: 1,
+                explanation: "آمن الشيخ زايد رحمه الله بعمق بأن الاتحاد قوة، وأن التشتت ضعف، وصاغ رؤية حكيمة جعلت من الإمارات نموذجاً عالمياً متميزاً للتلاحم والقوة والتطور الشامل."
+            },
+            {
+                id: 21,
+                category: "الهوية والبحوث الإسلامية",
+                topic: "الشيخ زايد بن سلطان رحمه الله",
+                text: "كيف ترجم الشيخ زايد بن سلطان رحمه الله فكر التسامح مع الآخرين في مسيرته القيادية؟",
+                options: [
+                    "عبر إطلاق المساعدات الإنسانية الإغاثية لكل محتاج حول العالم دون النظر إلى جنسه أو لونه أو دينه",
+                    "باقتصار تبادل الزيارات الثنائية على الوفود المتطابقة فكرياً فقط",
+                    "بفرض شروط مسبقة لتقديم المعونات للدول النامية",
+                    "بالتركيز على الشأن المحلي وإغلاق العلاقات الخارجية"
+                ],
+                correct: 0,
+                explanation: "أسس الشيخ زايد رحمه الله قيم العمل الإنساني النبيل للإمارات؛ حيث تقدم الدولة المساعدات ببعد إنساني محض، مما رسخ مكانة الدولة كعاصمة عالمية للتسامح والعطاء."
+            },
+            // 11. Knowledge Economy
+            {
+                id: 22,
+                category: "الفقه الإسلامي ومعاملاته",
+                topic: "الإسلام واقتصاد المعرفة",
+                text: "ما هو المكون الأساسي والمحرك الرئيسي لإنتاج القيمة والثروة في (اقتصاد المعرفة)؟",
+                options: [
+                    "رأس المال العيني والآلات الضخمة التقليدية",
+                    "المواد الخام والمصادر الطبيعية غير المتجددة كالمعادن",
+                    "العقل البشري والمعلومات والابتكار وتوظيف التكنولوجيا المتقدمة",
+                    "العمالة البدنية الرخيصة في المصانع الكبرى"
+                ],
+                correct: 2,
+                explanation: "اقتصاد المعرفة يقوم بصفة أساسية على توظيف العقول البشرية والابتكارات والذكاء الاصطناعي والمعلومات لإنتاج قيمة مضافة وتنمية مستدامة."
+            },
+            {
+                id: 23,
+                category: "الفقه الإسلامي ومعاملاته",
+                topic: "الإسلام واقتصاد المعرفة",
+                text: "ما الضابط الإنساني والشرعي الذي يوجبه الإسلام على تطبيقات اقتصاد المعرفة؟",
+                options: [
+                    "منع استخدام الحواسيب والإنترنت في الاستثمارات",
+                    "أن يوجه الابتكار والمعرفة لإعمار الأرض ونفع الإنسانية وتجنب الأضرار الأخلاقية والبيئية والمجتمعية",
+                    "احتكار المعارف العلمية لمنع المنافسين من الاستفادة",
+                    "جعل المكاسب المادية هي المحرك الوحيد دون اعتبار للقيم"
+                ],
+                correct: 1,
+                explanation: "تضع الشريعة ضوابط أخلاقية صارمة تضمن توظيف العلوم والابتكارات في إسعاد البشر وحفظ القيم الأخلاقية والبيئية ومنع الأضرار والأنانية الاحتكارية المفرطة."
+            },
+            // QUESTION 25 (حكم التنوين في سحابا ركاما) REMOVED
+            // 12. Deep & Cosmical Wonders
+            {
+                id: 24,
+                category: "التفسير وعلوم القرآن",
+                topic: "سورة النور - دلالات وعظمة الله",
+                text: "تشير الآية الكريمة: <span class='q-verse'>{يُقَلِّبُ اللَّهُ اللَّيْلَ وَالنَّهَارَ}</span> إلى مظهر كوني يدل على:",
+                options: [
+                    "ثبات الأحوال الاقتصادية للبشر",
+                    "قوانين الحركة الكونية ونظام الزمن الدال على وحدانية وعظمة الخالق",
+                    "حدوث الكسوف والخسوف شهرياً",
+                    "انتهاء دورة الحياة على الأرض فجأة"
+                ],
+                correct: 1,
+                explanation: "تقليب الليل والنهار واختلاف طولهما ومجيء أحدهما خلف الآخر آية كونية تدل على كمال القدرة الربانية والنظام الإعجازي المحكم للكون."
+            },
+            {
+                id: 25,
+                category: "الحديث الشريف والآداب",
+                topic: "آداب الإسلام في الرؤى والأحلام",
+                text: "ما هو الموقف الشرعي والتحذير من لجوء بعض الناس للمشعوذين أو قنوات الاتصال غير الموثوقة لتفسير الرؤى؟",
+                options: [
+                    "سلوك مباح للتسلية ومعرفة المستقبل",
+                    "ممارسة خاطئة ومرفوضة شرعاً؛ لأن تفسير الرؤى علم يعتمد على الفراسة والتقوى والضوابط الشرعية ولا يسند للجهال والمشعوذين",
+                    "مستحب للوقاية من الحسد",
+                    "واجب عند رؤية الكوابيس المتكررة"
+                ],
+                correct: 1,
+                explanation: "تفسير الرؤى فتوى شرعية وفراسة لا تجوز إتاحتها لغير المختصين والعلماء الأتقياء، تجنباً للوقوع في الدجل وتخريب الاستقرار النفسي للناس بأوهام باطلة."
+            },
+            {
+                id: 26,
+                category: "الفقه الإسلامي ومعاملاته",
+                topic: "النظام الاقتصادي في الإسلام",
+                text: "يتفوق النظام الاقتصادي الإسلامي على النظام الرأسمالي في نقطة جوهرية لحماية الضعفاء هي:",
+                options: [
+                    "السماح بالاحتكار الكامل للتجار لزيادة الأرباح",
+                    "فرض المسؤولية الاجتماعية والحد من تغول رأس المال عبر تشريعات الزكاة والتكافل ومنع الربا والغش والأنانية",
+                    "منع الأفراد من تملك العقارات والسيارات الشخصية",
+                    "تثبيت الأسعار بشكل جبري يضر بحق البائع والمشتري معاً"
+                ],
+                correct: 1,
+                explanation: "الرأسمالية تركز على الفردية وحرية الأسواق المطلقة مما يسبب الفجوات الكبيرة، بينما يضع الإسلام ضوابط أخلاقية وأدوات تكافلية كالزكاة تضمن التوازن وتمنع تكدس المال بيد فئة محدودة."
+            },
+            {
+                id: 27,
+                category: "العقيدة والفكر الإسلامي",
+                topic: "درس الاتباع والتقليد",
+                text: "يُعد التزام الأطباء بالبروتوكولات الطبية العالمية المعتمدة في المستشفيات مثالاً حياً وتطبيقاً معاصراً لـ:",
+                options: [
+                    "التقليد الأعمى المذموم شرعاً لغياب عقولهم",
+                    "الاتباع المنهجي القائم على العلم والخبرة والتخصص لتحقيق المصلحة وحفظ الأنفس وهو جائز ومطلوب",
+                    "التنازل عن التراث الوطني الإماراتي",
+                    "الخروج عن التعاليم الشرعية"
+                ],
+                correct: 1,
+                explanation: "اتباع التخصص والبروتوكولات العلمية القائمة على تجارب مثبتة من أهل الاختصاص يندرج تحت طاعة العلم والبحث المنهجي المحمود شرعاً وعقلاً لحفظ النفس الإنسانية."
+            },
+            {
+                id: 28,
+                category: "الهوية والبحوث الإسلامية",
+                topic: "الشيخ زايد بن سلطان رحمه الله",
+                text: "ترسيخاً لنهج الوالد المؤسس الشيخ زايد رحمه الله، كيف تسهم المدارس والشباب اليوم في حفظ إرثه الأصيل؟",
+                options: [
+                    "بالتركيز على العلوم النظرية فقط وتجاهل الأنشطة الوطنية",
+                    "بالمحافظة على تماسك المجتمع والاتحاد، وتعميق قيم التسامح والتعايش، والتفوق العلمي لبناء اقتصاد معرفة واعد للدولة",
+                    "بالتقليد المطلق للثقافات الخارجية وتجاوز العادات التراثية",
+                    "بالانعزال عن العالم الخارجي"
+                ],
+                correct: 1,
+                explanation: "مواصلة بناء الاتحاد وتطويره يتطلب شباباً مسلحاً بالعلم والوعي والهوية والقيم الإنسانية الرفيعة لتظل الإمارات منارة رائدة في التسامح والابتكار المعرفي."
+            }
+        ];
+
+        // Global State variables
+        let examMode = 'exam'; // 'exam' or 'practice'
+        let currentQuestionIdx = 0;
+        let userAnswers = {}; // { questionId: selectedOptionIdx }
+        let flaggedQuestions = {}; // { questionId: true/false }
+        let timerInterval = null;
+        let timeRemaining = 120 * 60; // 120 minutes in seconds
+        let currentFilter = 'all'; // 'all', 'correct', 'wrong'
+        let baseFontSize = 16; // default font size in px
+
+        // Initialize App on DOM Loaded
+        window.onload = function() {
+            // Check for system dark mode preference or cached mode
+            if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.classList.add('dark');
+            } else {
+                document.documentElement.classList.remove('dark');
+            }
+        }
+
+        // Toggle Theme
+        function toggleTheme() {
+            if (document.documentElement.classList.contains('dark')) {
+                document.documentElement.classList.remove('dark');
+                localStorage.theme = 'light';
+            } else {
+                document.documentElement.classList.add('dark');
+                localStorage.theme = 'dark';
+            }
+        }
+
+        // Custom modal controls
+        function toggleModal(modalId, isVisible) {
+            const modal = document.getElementById(modalId);
+            if (isVisible) {
+                modal.classList.remove('hidden');
+            } else {
+                modal.classList.add('hidden');
+            }
+        }
+
+        // Show Custom Alert Dialog instead of Native Browser Alerts
+        function showCustomAlert(title, message, isConfirm = false, onConfirm = null) {
+            const modal = document.getElementById('alertModal');
+            document.getElementById('alertTitle').innerText = title;
+            document.getElementById('alertMessage').innerText = message;
+            
+            const btnContainer = document.getElementById('alertActionButtons');
+            btnContainer.innerHTML = '';
+
+            if (isConfirm) {
+                // Construct YES button
+                const yesBtn = document.createElement('button');
+                yesBtn.className = 'flex-1 bg-rose-600 hover:bg-rose-700 text-white font-bold py-2.5 px-4 rounded-xl text-sm transition';
+                yesBtn.innerText = 'نعم، تسليم الآن';
+                yesBtn.onclick = function() {
+                    modal.classList.add('hidden');
+                    if (onConfirm) onConfirm();
+                };
+
+                // Construct NO button
+                const noBtn = document.createElement('button');
+                noBtn.className = 'flex-1 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 font-bold py-2.5 px-4 rounded-xl text-sm transition';
+                noBtn.innerText = 'إلغاء وتراجع';
+                noBtn.onclick = function() {
+                    modal.classList.add('hidden');
+                };
+
+                btnContainer.appendChild(noBtn);
+                btnContainer.appendChild(yesBtn);
+            } else {
+                // Regular OK alert button
+                const okBtn = document.createElement('button');
+                okBtn.className = 'w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 px-4 rounded-xl text-sm transition';
+                okBtn.innerText = 'حسناً، فهمت';
+                okBtn.onclick = function() {
+                    modal.classList.add('hidden');
+                };
+                btnContainer.appendChild(okBtn);
+            }
+
+            modal.classList.remove('hidden');
+        }
+
+        // Start Exam function (Triggered from landing page)
+        function startExam() {
+            // Identify selected mode
+            const selectedMode = document.querySelector('input[name="examModeSel"]:checked').value;
+            examMode = selectedMode;
+
+            // Update UI elements based on selected mode
+            const activeModeBadge = document.getElementById('activeModeBadge');
+            const timerContainer = document.getElementById('timerContainer');
+            
+            if (examMode === 'exam') {
+                activeModeBadge.innerText = 'وضع الامتحان الواقعي';
+                activeModeBadge.className = 'inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold bg-rose-100 text-rose-800 dark:bg-rose-950 dark:text-rose-300';
+                timerContainer.classList.remove('hidden');
+                timeRemaining = 120 * 60; // reset 120 mins
+                startTimer();
+            } else {
+                activeModeBadge.innerText = 'وضع التدريب الذاتي';
+                activeModeBadge.className = 'inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300';
+                timerContainer.classList.add('hidden');
+                if (timerInterval) clearInterval(timerInterval);
+            }
+
+            // Hide landing, show exam interface
+            document.getElementById('welcomeScreen').classList.add('hidden');
+            document.getElementById('quizInterface').classList.remove('hidden');
+
+            // Render navigation elements and load first question
+            buildQuestionsGrid();
+            goToQuestion(0);
+            updateProgressBar();
+        }
+
+        // Build the questions sidebar grid navigation
+        function buildQuestionsGrid() {
+            const gridContainer = document.getElementById('questionsGrid');
+            gridContainer.innerHTML = '';
+
+            questions.forEach((q, idx) => {
+                const btn = document.createElement('button');
+                btn.id = `gridBtn-${idx}`;
+                btn.innerText = idx + 1;
+                btn.className = getGridBtnStyles(idx);
+                btn.onclick = () => loadQuestion(idx);
+                gridContainer.appendChild(btn);
+            });
+        }
+
+        // Return appropriate tailwind classes for grid buttons based on state
+        function getGridBtnStyles(idx) {
+            const q = questions[idx];
+            const isCurrent = idx === currentQuestionIdx;
+            const isAnswered = userAnswers[q.id] !== undefined;
+            const isFlagged = flaggedQuestions[q.id] === true;
+
+            let baseStyle = "w-10 h-10 rounded-lg text-xs font-bold transition flex items-center justify-center border ";
+
+            if (isCurrent) {
+                baseStyle += "border-2 border-emerald-500 text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/40 ring-2 ring-emerald-500/20";
+            } else if (isFlagged) {
+                baseStyle += "bg-amber-500 text-white border-amber-600 hover:bg-amber-600";
+            } else if (isAnswered) {
+                baseStyle += "bg-emerald-600 text-white border-emerald-700 hover:bg-emerald-700";
+            } else {
+                baseStyle += "bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700";
+            }
+
+            return baseStyle;
+        }
+
+        // Handle navigation index changes
+        function goToQuestion(direction) {
+            const newIdx = currentQuestionIdx + direction;
+            if (newIdx >= 0 && newIdx < questions.length) {
+                loadQuestion(newIdx);
+            }
+        }
+
+        // Load specific question into the main details card
+        function loadQuestion(idx) {
+            currentQuestionIdx = idx;
+            const q = questions[idx];
+
+            // Update Metadata headers
+            document.getElementById('questionCategory').innerText = q.category;
+            document.getElementById('questionTopic').innerText = q.topic;
+            document.getElementById('questionNumberTitle').innerText = `السؤال رقم ${idx + 1} من أصل ${questions.length}`;
+            document.getElementById('activeQuestionText').innerHTML = q.text;
+
+            // Handle Flag status UI update
+            updateFlagBtnUI(q.id);
+
+            // Render Options
+            const optionsContainer = document.getElementById('optionsContainer');
+            optionsContainer.innerHTML = '';
+
+            const selectedAnswer = userAnswers[q.id];
+            const isAnswered = selectedAnswer !== undefined;
+
+            q.options.forEach((opt, optIdx) => {
+                const optionLabel = document.createElement('label');
+                const isSelected = selectedAnswer === optIdx;
+
+                // Dynamic option styling
+                let optionClasses = "relative flex items-center p-4 border rounded-xl cursor-pointer transition group text-right ";
+                
+                if (examMode === 'practice' && isAnswered) {
+                    // In practice mode, show correct/incorrect colors immediately
+                    if (optIdx === q.correct) {
+                        // Highlight correct choice
+                        optionClasses += "bg-emerald-50 dark:bg-emerald-950/30 border-emerald-500 text-emerald-800 dark:text-emerald-300 font-semibold";
+                    } else if (isSelected && optIdx !== q.correct) {
+                        // Highlight selected incorrect choice
+                        optionClasses += "bg-rose-50 dark:bg-rose-950/30 border-rose-500 text-rose-800 dark:text-rose-300";
+                    } else {
+                        // Unselected neutral choices
+                        optionClasses += "bg-slate-50/50 dark:bg-slate-900/50 border-slate-200 dark:border-slate-800 opacity-60";
+                    }
+                } else {
+                    // Standard exam mode styling or unanswered practice question
+                    if (isSelected) {
+                        optionClasses += "bg-emerald-50 dark:bg-emerald-950/20 border-emerald-500 text-emerald-700 dark:text-emerald-300 ring-1 ring-emerald-500";
+                    } else {
+                        optionClasses += "bg-slate-50 dark:bg-slate-900 border-slate-200 dark:border-slate-800 hover:border-emerald-500 hover:bg-emerald-50/30 dark:hover:bg-emerald-950/10";
+                    }
+                }
+
+                optionLabel.className = optionClasses;
+
+                // Create the actual input tag
+                const inputRadio = document.createElement('input');
+                inputRadio.type = "radio";
+                inputRadio.name = "questionOptions";
+                inputRadio.value = optIdx;
+                inputRadio.checked = isSelected;
+                inputRadio.className = "absolute top-5 left-4 h-5 w-5 text-emerald-600 focus:ring-emerald-500 border-slate-300";
+                
+                // Disable inputs in practice mode if already answered
+                if (examMode === 'practice' && isAnswered) {
+                    inputRadio.disabled = true;
+                }
+
+                // Append selection listener
+                inputRadio.onchange = () => handleAnswerSelect(q.id, optIdx);
+
+                // Option Text
+                const textSpan = document.createElement('span');
+                textSpan.className = "pr-8 block text-sm font-medium leading-relaxed";
+                textSpan.innerText = opt;
+
+                // Custom badge (أ, ب, ج, د)
+                const letterBadge = document.createElement('span');
+                const letterMapping = ['أ', 'ب', 'ج', 'د'];
+                letterBadge.className = `absolute right-4 w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold border ${isSelected ? 'bg-emerald-600 text-white border-emerald-600' : 'bg-slate-200 text-slate-700 dark:bg-slate-800 dark:text-slate-300 border-slate-300 dark:border-slate-700'}`;
+                letterBadge.innerText = letterMapping[optIdx] || '';
+
+                optionLabel.appendChild(inputRadio);
+                optionLabel.appendChild(letterBadge);
+                optionLabel.appendChild(textSpan);
+
+                // Check and highlight icons for immediate visual feedback in practice mode
+                if (examMode === 'practice' && isAnswered) {
+                    if (optIdx === q.correct) {
+                        const checkIcon = document.createElement('span');
+                        checkIcon.className = "absolute left-10 text-emerald-600 dark:text-emerald-400 font-bold text-lg";
+                        checkIcon.innerHTML = "<i class='fa-solid fa-circle-check'></i>";
+                        optionLabel.appendChild(checkIcon);
+                    } else if (isSelected && optIdx !== q.correct) {
+                        const timesIcon = document.createElement('span');
+                        timesIcon.className = "absolute left-10 text-rose-600 dark:text-rose-400 font-bold text-lg";
+                        timesIcon.innerHTML = "<i class='fa-solid fa-circle-xmark'></i>";
+                        optionLabel.appendChild(timesIcon);
+                    }
+                }
+
+                optionsContainer.appendChild(optionLabel);
+            });
+
+            // Practice Mode immediate feedback card
+            const trainingFeedback = document.getElementById('trainingFeedback');
+            if (examMode === 'practice' && isAnswered) {
+                trainingFeedback.classList.remove('hidden');
+                const isCorrect = selectedAnswer === q.correct;
+                
+                if (isCorrect) {
+                    trainingFeedback.className = "rounded-xl p-4 mb-4 bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800 text-emerald-800 dark:text-emerald-300 transition-all";
+                    document.getElementById('feedbackIcon').innerHTML = "<i class='fa-solid fa-face-smile'></i>";
+                    document.getElementById('feedbackTitle').innerText = "إجابة صحيحة وممتازة!";
+                } else {
+                    trainingFeedback.className = "rounded-xl p-4 mb-4 bg-rose-50 dark:bg-rose-950/30 border border-rose-200 dark:border-rose-800 text-rose-800 dark:text-rose-300 transition-all";
+                    document.getElementById('feedbackIcon').innerHTML = "<i class='fa-solid fa-circle-exclamation'></i>";
+                    document.getElementById('feedbackTitle').innerText = "إجابة خاطئة، انتبه للتفسير الشرعي:";
+                }
+                document.getElementById('feedbackText').innerHTML = q.explanation;
+            } else {
+                trainingFeedback.classList.add('hidden');
+            }
+
+            // Update Pagination buttons disabled state
+            document.getElementById('prevBtn').disabled = idx === 0;
+            const nextBtn = document.getElementById('nextBtn');
+            if (idx === questions.length - 1) {
+                nextBtn.innerHTML = "تسليم الامتحان <i class='fa-solid fa-paper-plane mr-2'></i>";
+                nextBtn.className = "inline-flex items-center justify-center px-5 py-3 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-sm transition-all gap-2";
+                nextBtn.onclick = confirmSubmitExam;
+            } else {
+                nextBtn.innerHTML = "السؤال التالي <i class='fa-solid fa-chevron-left ml-2'></i>";
+                nextBtn.className = "inline-flex items-center justify-center px-5 py-3 rounded-xl bg-slate-900 text-white dark:bg-white dark:text-slate-900 hover:bg-slate-800 dark:hover:bg-slate-100 font-bold text-sm transition-all gap-2";
+                nextBtn.onclick = () => goToQuestion(1);
+            }
+
+            // Sync sidebar list style
+            buildQuestionsGrid();
+        }
+
+        // Action when user selects a radio option
+        function handleAnswerSelect(questionId, optionIdx) {
+            userAnswers[questionId] = optionIdx;
+            
+            // Sync status variables & side counters
+            updateProgressBar();
+            
+            // In practice mode, we reload the current question to show immediate corrections and explanation
+            if (examMode === 'practice') {
+                loadQuestion(currentQuestionIdx);
+            } else {
+                // In exam mode, simply build grid to mark the button as answered (emerald color)
+                buildQuestionsGrid();
+            }
+        }
+
+        // Toggle flagging for the active question
+        function toggleFlagCurrentQuestion() {
+            const activeQuestion = questions[currentQuestionIdx];
+            flaggedQuestions[activeQuestion.id] = !flaggedQuestions[activeQuestion.id];
+            
+            updateFlagBtnUI(activeQuestion.id);
+            buildQuestionsGrid();
+            updateProgressBar();
+        }
+
+        // Sync Flag Button Styles and labels based on state
+        function updateFlagBtnUI(questionId) {
+            const flagIcon = document.getElementById('flagIcon');
+            const flagText = document.getElementById('flagText');
+            const flagBtn = document.getElementById('flagBtn');
+
+            const isFlagged = flaggedQuestions[questionId] === true;
+
+            if (isFlagged) {
+                flagIcon.className = "fa-solid fa-flag text-amber-500 animate-bounce";
+                flagText.innerText = "مُميز للمراجعة";
+                flagBtn.className = "inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-semibold border border-amber-500 bg-amber-50 dark:bg-amber-950/20 text-amber-600 dark:text-amber-400 transition";
+            } else {
+                flagIcon.className = "fa-regular fa-flag";
+                flagText.innerText = "تمييز للمراجعة";
+                flagBtn.className = "inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-semibold border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-900 text-slate-500 dark:text-slate-400 transition";
+            }
+        }
+
+        // Calculate and update progress indicators
+        function updateProgressBar() {
+            let answeredCount = 0;
+            let flaggedCount = 0;
+
+            questions.forEach(q => {
+                if (userAnswers[q.id] !== undefined) answeredCount++;
+                if (flaggedQuestions[q.id] === true) flaggedCount++;
+            });
+
+            // Counters in sidebar
+            document.getElementById('answeredCounter').innerText = `${answeredCount} / ${questions.length}`;
+            document.getElementById('flaggedCounter').innerText = flaggedCount;
+
+            // Bar indicator
+            const progressPercentValue = Math.round((answeredCount / questions.length) * 100);
+            document.getElementById('progressPercent').innerText = `${progressPercentValue}%`;
+            document.getElementById('progressBarFill').style.width = `${progressPercentValue}%`;
+        }
+
+        // Timer controller for exam mode
+        function startTimer() {
+            if (timerInterval) clearInterval(timerInterval);
+            
+            const countdownTimer = document.getElementById('countdownTimer');
+            const timerContainer = document.getElementById('timerContainer');
+            const timerIcon = document.getElementById('timerIcon');
+
+            timerInterval = setInterval(() => {
+                timeRemaining--;
+
+                if (timeRemaining <= 0) {
+                    clearInterval(timerInterval);
+                    countdownTimer.innerText = "00:00";
+                    showCustomAlert("انتهى وقت الامتحان!", "لقد نفد الوقت المخصص للامتحان. سيقوم النظام بحفظ إجاباتك وعرض تقرير الأداء الآن.", false);
+                    submitExam();
+                } else {
+                    const mins = Math.floor(timeRemaining / 60);
+                    const secs = timeRemaining % 60;
+                    countdownTimer.innerText = `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
+
+                    // Warn user at less than 10 minutes (600 seconds)
+                    if (timeRemaining < 600) {
+                        timerContainer.className = "flex items-center justify-between p-3 rounded-xl bg-rose-50 dark:bg-rose-950/30 border border-rose-500/50 mb-4 animate-pulse";
+                        countdownTimer.className = "font-mono text-xl font-bold text-rose-600 dark:text-rose-400";
+                        timerIcon.className = "text-rose-600 animate-ping text-lg";
+                    } else {
+                        timerContainer.className = "flex items-center justify-between p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200/50 dark:border-slate-800/50 mb-4";
+                        countdownTimer.className = "font-mono text-xl font-bold text-slate-800 dark:text-white";
+                        timerIcon.className = "text-rose-500 animate-pulse text-lg";
+                    }
+                }
+            }, 1000);
+        }
+
+        // Safe Trigger to submit exam and verify completeness
+        function confirmSubmitExam() {
+            let unanswered = 0;
+            questions.forEach(q => {
+                if (userAnswers[q.id] === undefined) unanswered++;
+            });
+
+            let message = "هل أنت متأكد من رغبتك في تسليم الامتحان والحصول على النتيجة؟";
+            if (unanswered > 0) {
+                message = `انتبه! لديك ${unanswered} سؤالاً لم تجب عليها بعد. هل ترغب بالتسليم على أي حال؟`;
+            }
+
+            showCustomAlert("تأكيد تسليم الامتحان", message, true, submitExam);
+        }
+
+        // Calculate score and show results screen
+        function submitExam() {
+            if (timerInterval) clearInterval(timerInterval);
+
+            // Hide exam interface
+            document.getElementById('quizInterface').classList.add('hidden');
+            
+            // Calculate Score Stats
+            let correctCount = 0;
+            
+            // Calculate by Categories
+            const categoriesStats = {}; // { categoryName: { correct: 0, total: 0 } }
+
+            questions.forEach(q => {
+                if (!categoriesStats[q.category]) {
+                    categoriesStats[q.category] = { correct: 0, total: 0 };
+                }
+                categoriesStats[q.category].total++;
+
+                const selected = userAnswers[q.id];
+                if (selected !== undefined && selected === q.correct) {
+                    correctCount++;
+                    categoriesStats[q.category].correct++;
+                }
+            });
+
+            const totalScorePercentage = Math.round((correctCount / questions.length) * 100);
+
+            // Populate overall results text
+            document.getElementById('resultsScoreNum').innerText = `${totalScorePercentage}%`;
+            document.getElementById('resultsStatsSummary').innerText = `تم حل ${correctCount} سؤال صحيح من أصل ${questions.length}`;
+
+            // Set Grade and Custom Performance feedback descriptions
+            const resultsGrade = document.getElementById('resultsGrade');
+            const feedbackDescription = document.getElementById('feedbackDescription');
+            const resultsTitle = document.getElementById('resultsTitle');
+
+            if (resultsTitle) {
+                resultsTitle.innerText = "مبارك!!";
+            }
+
+            if (totalScorePercentage >= 90) {
+                resultsGrade.innerText = "ممتاز جـداً - متفوق";
+                resultsGrade.className = "text-xs font-bold text-emerald-600 dark:text-emerald-400 mt-1 bg-emerald-50 dark:bg-emerald-950 px-2.5 py-1 rounded-full";
+            } else if (totalScorePercentage >= 75) {
+                resultsGrade.innerText = "جيد جداً - متمكن";
+                resultsGrade.className = "text-xs font-bold text-teal-600 dark:text-teal-400 mt-1 bg-teal-50 dark:bg-teal-950 px-2.5 py-1 rounded-full";
+            } else if (totalScorePercentage >= 50) {
+                resultsGrade.innerText = "مقبول - بحاجة لمراجعة";
+                resultsGrade.className = "text-xs font-bold text-amber-600 dark:text-amber-500 mt-1 bg-amber-50 dark:bg-amber-950 px-2.5 py-1 rounded-full";
+            } else {
+                resultsGrade.innerText = "ضعيف - يحتاج لتدريب مكثف";
+                resultsGrade.className = "text-xs font-bold text-rose-600 dark:text-rose-400 mt-1 bg-rose-50 dark:bg-rose-950 px-2.5 py-1 rounded-full";
+            }
+
+            feedbackDescription.innerHTML = 'خذ لقطة شاشة و شاركني نتيجتك على تيلجرام <a href="https://t.me/OBAYKASH" target="_blank" class="text-emerald-600 dark:text-emerald-400 font-bold underline hover:opacity-80 transition">@OBAYKASH</a>';
+
+            // Animate SVG Progress Ring
+            const ring = document.getElementById('scoreRing');
+            const radius = ring.r.baseVal.value;
+            const circumference = 2 * Math.PI * radius;
+            const offset = circumference - (totalScorePercentage / 100) * circumference;
+            ring.style.strokeDasharray = circumference;
+            ring.style.strokeDashoffset = offset;
+
+            // Render Category Breakdowns
+            const breakdownContainer = document.getElementById('categoryBreakdownContainer');
+            breakdownContainer.innerHTML = '';
+
+            for (const catName in categoriesStats) {
+                const stat = categoriesStats[catName];
+                const catPercent = Math.round((stat.correct / stat.total) * 100);
+
+                const card = document.createElement('div');
+                card.className = "bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 p-4 rounded-2xl shadow-sm flex flex-col justify-between";
+                
+                // Color mapping based on performance
+                let progressColorClass = "bg-rose-500";
+                if (catPercent >= 85) progressColorClass = "bg-emerald-500";
+                else if (catPercent >= 60) progressColorClass = "bg-amber-500";
+
+                card.innerHTML = `
+                    <div>
+                        <span class="text-xs font-bold text-slate-400 dark:text-slate-500 block mb-1">المجال الرئيسي</span>
+                        <h4 class="font-bold text-slate-800 dark:text-slate-200 text-sm mb-3">${catName}</h4>
+                    </div>
+                    <div>
+                        <div class="flex justify-between items-center text-xs font-semibold mb-1.5 text-slate-500">
+                            <span>الإتقان والتمكن:</span>
+                            <span class="font-bold text-slate-800 dark:text-slate-300">${catPercent}%</span>
+                        </div>
+                        <div class="w-full bg-slate-100 dark:bg-slate-800 h-2 rounded-full overflow-hidden">
+                            <div class="${progressColorClass} h-full" style="width: ${catPercent}%"></div>
+                        </div>
+                        <span class="text-[10px] text-slate-400 mt-1 block">${stat.correct} صحيحة من أصل ${stat.total}</span>
+                    </div>
+                `;
+                breakdownContainer.appendChild(card);
+            }
+
+            // Render Detailed Review Section
+            buildDetailedReview();
+
+            // Display Results view
+            document.getElementById('resultsScreen').classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Build HTML for the comprehensive results review lists
+        function buildDetailedReview() {
+            const container = document.getElementById('detailedReviewContainer');
+            container.innerHTML = '';
+
+            questions.forEach((q, idx) => {
+                const selected = userAnswers[q.id];
+                const isCorrect = selected === q.correct;
+                const isUnanswered = selected === undefined;
+
+                // Create individual review card
+                const qCard = document.createElement('div');
+                qCard.id = `reviewCard-${q.id}`;
+                qCard.setAttribute('data-status', isUnanswered ? 'wrong' : (isCorrect ? 'correct' : 'wrong'));
+                qCard.className = `p-6 rounded-2xl border transition-all ${isCorrect ? 'bg-emerald-50/20 border-emerald-200 dark:bg-emerald-950/5 dark:border-emerald-900/40' : 'bg-rose-50/20 border-rose-200 dark:bg-rose-950/5 dark:border-rose-900/40'}`;
+
+                // Header metadata
+                let statusBadge = "";
+                if (isCorrect) {
+                    statusBadge = "<span class='inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300'><i class='fa-solid fa-circle-check ml-1'></i> إجابة صحيحة</span>";
+                } else if (isUnanswered) {
+                    statusBadge = "<span class='inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-slate-100 text-slate-800 dark:bg-slate-800 dark:text-slate-300'><i class='fa-solid fa-circle-question ml-1'></i> لم تتم الإجابة</span>";
+                } else {
+                    statusBadge = "<span class='inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-rose-100 text-rose-800 dark:bg-rose-950 dark:text-rose-300'><i class='fa-solid fa-circle-xmark ml-1'></i> إجابة خاطئة</span>";
+                }
+
+                const optionsReviewHTML = q.options.map((opt, optIdx) => {
+                    let optStyle = "p-3 rounded-lg text-xs leading-relaxed flex items-center justify-between border ";
+                    let optIcon = "";
+
+                    if (optIdx === q.correct) {
+                        optStyle += "bg-emerald-100/60 dark:bg-emerald-950/40 border-emerald-400 text-emerald-900 dark:text-emerald-200 font-semibold";
+                        optIcon = "<i class='fa-solid fa-circle-check text-emerald-600 dark:text-emerald-400'></i>";
+                    } else if (optIdx === selected) {
+                        optStyle += "bg-rose-100/60 dark:bg-rose-950/40 border-rose-400 text-rose-900 dark:text-rose-200";
+                        optIcon = "<i class='fa-solid fa-circle-xmark text-rose-600 dark:text-rose-400'></i>";
+                    } else {
+                        optStyle += "bg-slate-50 dark:bg-slate-900/40 border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400";
+                    }
+
+                    return `
+                        <div class="${optStyle}">
+                            <span>${optIdx + 1}. ${opt}</span>
+                            ${optIcon}
+                        </div>
+                    `;
+                }).join('');
+
+                qCard.innerHTML = `
+                    <div class="flex flex-wrap items-center justify-between gap-3 mb-4 pb-3 border-b border-slate-200/40 dark:border-slate-800/40">
+                        <div class="flex items-center gap-2">
+                            <span class="w-7 h-7 bg-slate-100 dark:bg-slate-800 rounded-full flex items-center justify-center text-xs font-extrabold text-slate-600 dark:text-slate-300">${idx + 1}</span>
+                            <span class="text-xs font-bold text-emerald-600 dark:text-emerald-400">${q.category}</span>
+                            <span class="text-xs text-slate-400 dark:text-slate-500">| ${q.topic}</span>
+                        </div>
+                        ${statusBadge}
+                    </div>
+
+                    <h4 class="text-sm font-bold text-slate-900 dark:text-white mb-4 leading-relaxed">${q.text}</h4>
+                    
+                    <div class="space-y-2.5 mb-4">
+                        ${optionsReviewHTML}
+                    </div>
+
+                    <div class="mt-4 p-4 rounded-xl bg-slate-100/60 dark:bg-slate-900/60 border border-slate-200/40 dark:border-slate-800/40 text-xs leading-relaxed">
+                        <strong class="text-slate-800 dark:text-slate-300 block mb-1 font-bold">التفسير التعليمي المعتمد:</strong>
+                        <p class="text-slate-600 dark:text-slate-400">${q.explanation}</p>
+                    </div>
+                `;
+
+                container.appendChild(qCard);
+            });
+        }
+
+        // Filter results list view
+        function filterReview(filterType) {
+            currentFilter = filterType;
+            
+            // Sync buttons classes
+            const btns = ['all', 'correct', 'wrong'];
+            btns.forEach(btn => {
+                const el = document.getElementById(`filter-${btn}`);
+                if (btn === filterType) {
+                    el.className = "px-3 py-1.5 font-bold rounded bg-white dark:bg-slate-700 shadow-sm transition";
+                } else {
+                    el.className = "px-3 py-1.5 font-bold rounded hover:bg-white dark:hover:bg-slate-700 transition";
+                }
+            });
+
+            // Toggle element displays based on data attributes
+            questions.forEach(q => {
+                const card = document.getElementById(`reviewCard-${q.id}`);
+                const status = card.getAttribute('data-status');
+
+                if (filterType === 'all') {
+                    card.classList.remove('hidden');
+                } else if (filterType === 'correct' && status === 'correct') {
+                    card.classList.remove('hidden');
+                } else if (filterType === 'wrong' && status === 'wrong') {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        }
+
+        // Restart entire simulator session
+        function restartExam() {
+            userAnswers = {};
+            flaggedQuestions = {};
+            currentQuestionIdx = 0;
+            currentFilter = 'all';
+
+            document.getElementById('resultsScreen').classList.add('hidden');
+            document.getElementById('welcomeScreen').classList.remove('hidden');
+            
+            // Reset stateful metrics
+            updateProgressBar();
+        }
+    </script>
+</body>
+</html>
